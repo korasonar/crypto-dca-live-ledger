@@ -1,0 +1,11 @@
+[
+  {"name": "semana", "type": "INTEGER"},
+  {"name": "fecha", "type": "DATE"},
+  {"name": "ars_invertidos", "type": "FLOAT"},
+  {"name": "tc_usdt", "type": "FLOAT"},
+  {"name": "usd_invertidos", "type": "FLOAT"},
+  {"name": "precio_btc", "type": "FLOAT"},
+  {"name": "btc_comprado", "type": "FLOAT"},
+  {"name": "fee_usd", "type": "FLOAT"},
+  {"name": "estado_custodia", "type": "STRING"}
+]
