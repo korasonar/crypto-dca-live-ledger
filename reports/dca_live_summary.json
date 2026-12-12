@@ -1,0 +1,14 @@
+{
+  "updated_at_utc": "2026-12-12T06:45:31Z",
+  "target_horizon_weeks": 70,
+  "completed_weeks": 0,
+  "avance_plan_pct": 0.0,
+  "capital_acumulado_ars": 0,
+  "capital_acumulado_usd": 0,
+  "btc_acumulado": 0,
+  "costo_promedio_usd": 0.0,
+  "fees_acumulados_usd": 0,
+  "btc_pendiente_retiro": 0,
+  "btc_en_autocustodia": 0,
+  "recent_entries": []
+}

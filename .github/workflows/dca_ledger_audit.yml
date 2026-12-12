@@ -1,0 +1,24 @@
+name: DCA Ledger Schema & Metrics Audit
+on:
+  push:
+    paths: ['data/purchases_log.csv']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  validate-ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Recompute Audited DCA Summary
+        run: python src/log_dca_purchase.py --recalculate
+      - name: Commit Updated Summary
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/dca_live_summary.json
+          git diff --staged --quiet || git commit -m "chore(dca): update live accumulation metrics summary"
+          git push
